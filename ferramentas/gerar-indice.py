@@ -10,7 +10,7 @@ from bs4 import BeautifulSoup
 
 RAIZ = Path(__file__).resolve().parent.parent
 PAGINAS = ['historia.html', 'servicos.html', 'pesquisa.html', 'normalizacao.html',
-           'acervo.html', 'faq.html', 'localizacao.html']
+           'acervo.html', 'faq.html', 'localizacao.html', 'videos.html']
 
 
 def slug(t):
